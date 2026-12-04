@@ -10,7 +10,7 @@ I could learn Rust while doing AoC 2026?
 - understand the problem deeply
 - learn new things
 - refresh others...
-- STL is allowed
+- **only** STL is allowed
 - have fun!!!
 
 
