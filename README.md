@@ -19,3 +19,7 @@ I could learn Rust while doing AoC 2026?
 - articles and other sites are allowed if needed to refresh some abstract idea
 - no LLM until the code is working with results
 - after finishing the code, an LLM can be used as "rubber ducking" and chat more about Rust and related topics
+
+
+### run
+cargo run --bin day_01

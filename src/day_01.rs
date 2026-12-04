@@ -3,6 +3,8 @@ use std::fs::File;
 use std::io::{BufRead, BufReader};
 use std::vec::Vec;
 
+const INPUT_FILE: &str = "day_01.txt";
+
 #[derive(Debug, Clone)]
 struct IdRanking {
     id: u32,
@@ -18,9 +20,9 @@ fn main() {
 
     // load the input, a file with a list of ids. create a raking of repetead ids with this.
     let mut ranking: HashMap<u32, u32> = HashMap::new();
-    match File::open("input.txt") {
+    match File::open(INPUT_FILE) {
         Err(err) => {
-            panic!("Error to open input.txt file: {}", err);
+            panic!("Error to open {} file: {}", INPUT_FILE, err);
         }
         Ok(file) => {
             let buf = BufReader::new(file);
